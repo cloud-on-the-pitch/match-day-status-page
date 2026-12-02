@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Match Day Status</title>
+<style>
+body { font-family: Arial; background: #0f172a; color: white; text-align: center; padding: 20px; }
+.card { background: #1e293b; padding: 20px; margin: 15px auto; max-width: 500px; border-radius: 12px; }
+.ok { color: #22c55e; font-weight: bold; }
+.warn { color: #facc15; font-weight: bold; }
+h1 { color: #38bdf8; }
+</style>
+</head>
+<body>
+<h1>🏟️ MATCH DAY STATUS</h1>
+<p>Cape Town Stadium | Kick-off 19:30 | Live</p>
+
+<div class="card"><h2>📺 Live Stream</h2><p class="ok">● OPERATIONAL</p><p>1080p | 12,480 viewers</p></div>
+<div class="card"><h2>🎟️ Ticketing</h2><p class="ok">● OPERATIONAL</p><p>98% scanned | Gates A, B Open</p></div>
+<div class="card"><h2>📶 Stadium WiFi</h2><p class="warn">● DEGRADED</p><p>High traffic in North Stand</p></div>
+<div class="card"><h2>⚽ Score Feed</h2><p class="ok">● LIVE</p><p>CT City 1 - 0 Pirates | 67'</p></div>
+
+<p>Last updated: <span id="time"></span></p>
+<script>document.getElementById('time').innerText = new Date().toLocaleTimeString();</script>
+</body>
+</html>
